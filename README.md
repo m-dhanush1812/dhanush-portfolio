@@ -12,13 +12,13 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 I'm Dhanush M, a B.E. Computer Science and Engineering student at Thiagarajar College of Engineering (TCE), passionate about software development, artificial intelligence, and building technology-driven solutions.
 
 This portfolio represents my technical journey, skills, projects, achievements, and passion for solving real-world problems through technology.
 
-## 🚀 Portfolio Features
+##  Portfolio Features
 
 - Professional personal introduction
 - Technical skills and expertise
@@ -28,7 +28,7 @@ This portfolio represents my technical journey, skills, projects, achievements, 
 - Contact and social profiles
 - Responsive website experience
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 - React
 - TypeScript
@@ -37,13 +37,13 @@ This portfolio represents my technical journey, skills, projects, achievements, 
 - HTML
 - Netlify
 
-## 🌐 Live Website
+##  Live Website
 
 **Explore my portfolio:**
 
 https://dhanushmstudentportfolio.netlify.app/
 
-## 💻 Run Locally
+##  Run Locally
 
 1. Clone this repository:
 
@@ -75,7 +75,7 @@ https://dhanushmstudentportfolio.netlify.app/
    npm run build
    ```
 
-## 📬 Connect With Me
+##  Connect With Me
 
 - **GitHub:** https://github.com/m-dhanush1812
 - **LinkedIn:** https://www.linkedin.com/in/dhanush-m-cse-tce
