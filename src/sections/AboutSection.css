@@ -1,0 +1,123 @@
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+}
+
+.about-narrative {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.about-lead {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.55rem, 2.5vw, 2.15rem);
+  line-height: 1.28;
+  color: var(--text-bone);
+}
+
+.about-paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  color: var(--text-silver);
+  font-size: clamp(0.96rem, 1.15vw, 1.05rem);
+  line-height: 1.78;
+}
+
+.about-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 0.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.about-fact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.about-fact-label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.about-fact-value {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-bone);
+}
+
+.about-fact-value.accent {
+  color: var(--crimson-bright);
+}
+
+.about-footnote {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.about-qualities {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.quality-card {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 1rem;
+  padding: 1.25rem 1.35rem;
+  align-items: start;
+}
+
+.quality-card:hover {
+  transform: translateX(6px);
+}
+
+.quality-index {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  color: var(--crimson-bright);
+  padding-top: 0.2rem;
+}
+
+.quality-title {
+  font-family: var(--font-display);
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: var(--text-bone);
+  margin-bottom: 0.28rem;
+}
+
+.quality-desc {
+  font-size: 0.9rem;
+  color: var(--text-silver);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-facts {
+    grid-template-columns: 1fr;
+  }
+}

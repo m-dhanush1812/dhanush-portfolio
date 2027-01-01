@@ -1,0 +1,221 @@
+.skills-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 1.75rem;
+}
+
+.filter-pill {
+  padding: 0.5rem 0.98rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  border: 1px solid var(--border-hairline);
+  background: rgba(15, 15, 18, 0.7);
+  color: var(--text-silver);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.filter-pill:hover {
+  border-color: var(--border-strong);
+  color: var(--text-bone);
+}
+
+.filter-pill.is-active {
+  border-color: var(--crimson-bright);
+  background: rgba(229, 9, 20, 0.16);
+  color: var(--text-bone);
+  box-shadow: 0 0 18px rgba(229, 9, 20, 0.2);
+}
+
+.skills-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.constellation-frame {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 450px;
+  padding: 1rem 1.25rem;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(229, 9, 20, 0.12), transparent 62%),
+    linear-gradient(160deg, rgba(16, 16, 20, 0.92), rgba(7, 7, 9, 0.96));
+}
+
+.constellation-hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.16em;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.constellation-canvas {
+  width: 100%;
+  height: 360px;
+  cursor: grab;
+  touch-action: none;
+}
+
+.constellation-canvas:active {
+  cursor: grabbing;
+}
+
+.constellation-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.3rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  color: var(--text-silver);
+}
+
+.legend-item i {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.skill-dossier {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.75rem;
+}
+
+.dossier-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.dossier-category {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.dossier-tier {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid;
+  border-radius: 2px;
+}
+
+.dossier-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  font-weight: 800;
+  color: var(--text-bone);
+  line-height: 1.1;
+}
+
+.dossier-summary {
+  color: var(--text-silver);
+  font-size: 0.94rem;
+  line-height: 1.68;
+}
+
+.dossier-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.dossier-label {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--crimson-bright);
+}
+
+.dossier-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.dossier-evidence {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.skills-chip-rail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.skill-node-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.42rem 0.8rem;
+  border-radius: 2px;
+  border: 1px solid var(--border-hairline);
+  background: rgba(12, 12, 15, 0.72);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-silver);
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.skill-node-chip:hover,
+.skill-node-chip.is-active {
+  border-color: var(--crimson-bright);
+  color: var(--text-bone);
+  background: rgba(229, 9, 20, 0.12);
+}
+
+.chip-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+@media (max-width: 960px) {
+  .skills-stage {
+    grid-template-columns: 1fr;
+  }
+  .constellation-frame {
+    min-height: 360px;
+  }
+  .constellation-canvas {
+    height: 290px;
+  }
+}

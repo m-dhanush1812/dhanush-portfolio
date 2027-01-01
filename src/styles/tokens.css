@@ -1,0 +1,48 @@
+:root {
+  /* Core Palette — Pure Void & Restrained Crimson */
+  --bg-void: #050505;
+  --bg-obsidian: #0b0b0d;
+  --bg-carbon: #121216;
+  --bg-graphite: #19191f;
+  --bg-glass: rgba(11, 11, 13, 0.72);
+
+  --crimson-bright: #ff2020;
+  --crimson-core: #e50914;
+  --crimson-velvet: #b80018;
+  --crimson-deep: #5e030d;
+  --crimson-glow: rgba(229, 9, 20, 0.22);
+  --crimson-border: rgba(229, 9, 20, 0.42);
+  --crimson-subtle: rgba(229, 9, 20, 0.08);
+
+  --text-bone: #f5f2ee;
+  --text-silver: #b3aeaa;
+  --text-muted: #7a7571;
+  --text-dim: #4d4946;
+
+  --border-hairline: rgba(245, 242, 238, 0.09);
+  --border-strong: rgba(245, 242, 238, 0.18);
+
+  /* Typography */
+  --font-display: 'Syne', 'Space Grotesk', system-ui, sans-serif;
+  --font-editorial: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1380px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --section-pad: clamp(5rem, 11vw, 9.5rem);
+
+  /* Motion */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-sharp: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Z-index layers */
+  --z-bg: 0;
+  --z-content: 10;
+  --z-nav: 50;
+  --z-modal: 80;
+  --z-intro: 100;
+  --z-cursor: 120;
+  --z-grain: 130;
+}
